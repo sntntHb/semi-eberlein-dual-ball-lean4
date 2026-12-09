@@ -1,0 +1,23 @@
+{
+  "title": "Semi-Eberlein Inheritance for Dual Unit Balls of $C(K)$ Spaces and $C(K_\\rho)$ (arXiv:2402.18442v3)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization resolving the $C(K_\\rho)$ question of Problem 7.4(3) from P. Hájek and T. Russo, Norming Markushevich bases: recent results and open problems (arXiv:2402.18442v3, 2024–2025; Pure and Applied Functional Analysis, Vol. 10, No. 4, pp. 825–857, 2025).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2402.18442",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
