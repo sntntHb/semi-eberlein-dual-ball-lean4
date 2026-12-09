@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4719](https://img.shields.io/badge/unsolved--science-PR%20%234719-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4719)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990824.svg)](https://doi.org/10.5281/zenodo.24990824)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization resolving the **$C(K_\rho)$ question of Problem 7.4(3)** from P. Hájek and T. Russo, *Norming Markushevich bases: recent results and open problems* (`arXiv:2402.18442v3`, 2024–2025; *Pure and Applied Functional Analysis*, Vol. 10, No. 4, pp. 825–857, 2025).
 
